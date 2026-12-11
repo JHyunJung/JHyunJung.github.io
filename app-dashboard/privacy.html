@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>App Dashboard 개인정보처리방침</title>
+<style>
+  :root { color-scheme: light dark; --bg: #ffffff; --fg: #0d0f11; --muted: #4b5159; --accent: #0f766e; --line: #e3e6ea; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #0d0f11; --fg: #eceef1; --muted: #a9aeb5; --accent: #5eead4; --line: #23272d; } }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 20px; }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  p, li { color: var(--muted); }
+  section { border-top: 1px solid var(--line); margin-top: 32px; padding-top: 8px; }
+  h2 { font-size: 18px; margin: 16px 0 8px; }
+  ul { padding-left: 20px; margin: 0; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<main>
+  <h1>App Dashboard 개인정보처리방침</h1>
+  <p>시행일: 2026년 12월 11일 · 운영자: 라누비(대표 정재현)</p>
+  <section>
+    <h2>1. 무엇을 하는 도구인가</h2>
+    <p>App Dashboard는 개발자 본인이 자기 Mac에서만 실행하는 개인용 도구입니다. 개발자 본인의 Google 계정으로 로그인해 본인이 운영하는 앱의 AdMob 수익, Google Play 출시·품질·통계 데이터를 읽기 전용으로 가져옵니다. 다른 사람의 계정으로 로그인하는 기능은 없습니다.</p>
+  </section>
+  <section>
+    <h2>2. 사용하는 Google 데이터</h2>
+    <ul>
+      <li>AdMob 보고서(admob.readonly): 앱별 광고 수익, 노출 수 등 집계 지표</li>
+      <li>Google Play Developer API(androidpublisher): 출시 트랙 상태, 앱 리뷰 (조회만 하며 변경하지 않음)</li>
+      <li>Play Developer Reporting API(playdeveloperreporting): 비정상 종료율, ANR 비율 등 품질 지표</li>
+      <li>Cloud Storage 읽기(devstorage.read_only): Play Console이 제공하는 통계 보고서 파일</li>
+    </ul>
+  </section>
+  <section>
+    <h2>3. 저장과 공유</h2>
+    <p>가져온 데이터와 인증 토큰은 개발자 본인 Mac의 로컬 파일에만 저장되며, 외부 서버로 전송하거나 제3자와 공유·판매하지 않습니다. 광고나 사용자 프로파일링에 쓰지 않습니다. Google API에서 받은 정보의 사용은 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API 서비스 사용자 데이터 정책</a>(제한적 사용 요구사항 포함)을 따릅니다.</p>
+  </section>
+  <section>
+    <h2>4. 삭제와 권한 철회</h2>
+    <p>로컬 데이터 폴더와 토큰 파일을 지우면 모든 데이터가 삭제됩니다. <a href="https://myaccount.google.com/permissions">Google 계정 권한 페이지</a>에서 언제든 App Dashboard의 접근 권한을 철회할 수 있습니다.</p>
+  </section>
+  <section lang="en">
+    <h2>English summary</h2>
+    <p>App Dashboard is a personal tool run only by the developer on their own Mac. It signs in with the developer's own Google account and reads, without modifying, their own AdMob, Google Play and Play Console report data. Data and tokens stay in local files on that Mac; nothing is sent to other servers, shared, sold or used for advertising. Use of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements. Revoke access any time at myaccount.google.com/permissions.</p>
+  </section>
+  <section>
+    <h2>문의 · Contact</h2>
+    <p><a href="mailto:jhyun.rigel@gmail.com">jhyun.rigel@gmail.com</a></p>
+  </section>
+</main>
+</body>
+</html>
